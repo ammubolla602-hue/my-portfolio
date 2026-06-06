@@ -1,0 +1,363 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+body{
+    background: #0f172a;
+    color:white;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+nav a{
+    text-decoration:none;
+    color:white;
+}
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:50px;
+}
+.hero-text h1{
+    font-size:50px;
+}
+.hero-text h3{
+    margin-top:15px;
+}
+.hero-text span{
+    color:#38bdf8;
+}
+.hero-text p{
+    margin:20px 0;
+    line-height:1.7;
+}
+a button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+a button:hover{
+    background:white;
+    color:black;
+}
+/*image of amrutha next style cheyali*/
+.hero-img img{
+    width:280px;
+}
+/* social links of linkdin,github*/
+.social-links a{
+    margin-top: 20px;
+   text-decoration:none;
+   margin-right:15px;
+   color:white;
+   padding:10px 20px;
+   border:1px solid cyan;
+   border-radius:25px;
+   transition:0.3s;
+}
+.social-links a:hover{
+   background:cyan;
+   color:black;
+}
+/* 1st page of responsive*/
+@media (max-width:768px){
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+    .hero-text h1{
+           font-size: 35px;
+    }
+    .hero-img img{
+        width: 220px;
+        margin-top: 30px;
+    }
+    .social-links{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        margin-top: 10px;
+    }
+    a button{
+        width:100%;
+        font-size:14px;
+    }
+    .hero-text p{
+    font-size:14px;
+    line-height:1.8;
+}
+}
+/* about page css */
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 10%;
+    color: white;
+}
+.about-img img{
+    width: 300px;
+    border-radius: 20px;
+}
+.about-text h1{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.about-text p{
+    max-width: 600px;
+    line-height: 1.8;
+    font-size: 17px;
+}
+@media(max-width:768px){
+    .about{
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+    }
+    .about-img img{
+        width: 220px;
+    }
+    .about-text h1{
+        font-size: 35px;
+    }
+    .about-text p{
+        max-width: 300px;
+        margin: auto;
+    }
+    .about-img img{
+        margin-bottom: 25px;
+    }
+}
+/*skills page css*/
+.skills{
+    padding:80px 10%;
+    color:white;
+}
+.skills-text h1{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:50px;
+}
+.skills-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+.skill-card{
+    width:170px;
+    padding:25px;
+    text-align:center;
+    border:1px solid #38bdf8;
+    border-radius:15px;
+    transition:0.3s;
+}
+.skill-card i{
+    font-size:40px;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+.skill-card:hover{
+    transform:translateY(-8px);
+    background:#38bdf8;
+    color:black;
+}
+.skill-card:hover i{
+    color:black;
+}
+@media(max-width:768px){
+    .skills{
+        padding:50px 5%;
+    }
+    .skills-text h1{
+        font-size:35px;
+    }
+    .skills-box{
+        gap:15px;
+    }
+    .skill-card{
+        width:130px;
+        padding:20px;
+    }
+.skill-card i{
+        font-size:30px;
+    }
+     .skill-card h2{
+        font-size:18px;
+    }
+}
+/*projects page starts from here*/
+.projects{
+    padding:80px 10%;
+    color:white;
+}
+.projects-text h1{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:50px;
+}
+.project-box{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+.project-card{
+    width:320px;
+    padding:30px;
+    border:1px solid #38bdf8;
+    border-radius:15px;
+    transition:0.3s;
+}
+.project-card h2{
+    margin-bottom:15px;
+}
+.project-card p{
+    line-height:1.7;
+    margin-bottom:20px;
+}
+.project-card button{
+    padding:10px 20px;
+    border:none;
+    border-radius:25px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+}
+.project-card:hover{
+    transform:translateY(-8px);
+    background:#1e293b;
+}
+@media(max-width:768px){
+    .projects{
+        padding:50px 5%;
+    }
+    .projects-text h1{
+        font-size:35px;
+    }
+    .project-card{
+        width:100%;
+    }
+}
+/*contact page starts from here*/
+.contact{
+    padding:80px 10%;
+    color:white;
+}
+.contact-text h1{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:40px;
+}
+form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+form input,
+form textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+form button{
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+}
+@media(max-width:768px){
+     .contact{
+        padding:50px 5%;
+    }
+    .contact-text h1{
+        font-size:35px;
+    }
+    form{
+        width:100%;
+    }
+     form input,
+    form textarea{
+        width:100%;
+        font-size:14px;
+    }
+    form button{
+        width:100%;
+    }
+}
+/*footer section starts from here*/
+footer{
+    background:#020617;
+    padding:40px 10%;
+    text-align:center;
+    margin-top:50px;
+    color:white;
+}
+footer h1{
+    margin-bottom:20px;
+    font-size:35px;
+}
+.footer-links{
+    margin-bottom:20px;
+}
+.footer-links a{
+    text-decoration:none;
+    color:white;
+    margin:0 15px;
+    transition:0.3s;
+}
+.footer-links a:hover{
+    color:#38bdf8;
+}
+footer p{
+    font-size:14px;
+}
+@media(max-width:768px){
+    footer{
+        padding:30px 5%;
+    }
+
+    footer h1{
+        font-size:28px;
+    }
+
+    .footer-links{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+}
